@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gorilla Tag Color Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🦍 Gorilla Tag Color Converter</h1>
+
+  <!-- Color preview moved here -->
+  <div class="color-preview" id="preview"></div>
+
+  <div class="sliders">
+    <div class="slider-container">
+      <div class="value" id="rValue">0</div>
+      <input type="range" min="0" max="9" value="0" id="r" class="slider">
+      <span>R</span>
+    </div>
+    <div class="slider-container">
+      <div class="value" id="gValue">0</div>
+      <input type="range" min="0" max="9" value="0" id="g" class="slider">
+      <span>G</span>
+    </div>
+    <div class="slider-container">
+      <div class="value" id="bValue">0</div>
+      <input type="range" min="0" max="9" value="0" id="b" class="slider">
+      <span>B</span>
+    </div>
+  </div>
+
+  <button id="randomBtn">🎲 Random Color</button>
+
+  <div class="outputs">
+    <div class="output" id="rgbOutput"></div>
+    <div class="output" id="hexOutput"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
